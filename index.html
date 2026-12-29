@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#101418">
+<title>Mandarin, Slowly — 小明的故事</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header id="topbar">
+  <div class="brand"><span class="brand-zh">中文</span><span class="brand-name">Mandarin, Slowly</span></div>
+  <div id="streak-pill" title="Day streak"></div>
+</header>
+
+<main id="app"></main>
+
+<nav id="tabbar">
+  <button data-tab="today" class="tab active"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9L17 7M7 17l-2.1 2.1"/></svg><span>Today</span></button>
+  <button data-tab="lessons" class="tab"><svg viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19a2 2 0 0 1 2-2h13"/></svg><span>Stories</span></button>
+  <button data-tab="words" class="tab"><svg viewBox="0 0 24 24"><path d="M5 4h14M5 12h14M5 20h9"/></svg><span>Words</span></button>
+</nav>
+
+<script src="app.js"></script>
+</body>
+</html>
